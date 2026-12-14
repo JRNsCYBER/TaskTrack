@@ -1,0 +1,378 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Kumbh Sans', sans-serif;
+    font-family: 'Oswold', sans-serif;
+}
+
+.navbar {
+    background: #131313;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.navbar__container {
+    display: flex;
+    justify-content: space-between;
+    height: 80px;
+    z-index: 1;
+    width: 97%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 5px;
+}
+
+#navbar__logo {
+    background-color: #ff8177;
+    background-image: linear-gradient(to top, #eeff00 0%, #00aeff 100%);
+    background-size: 50%;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -moz-text-fill-colour: transparent;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 2rem;
+}
+
+.fa-gem {
+    margin-right: 0.5rem;
+}
+
+.navbar__menu {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    text-align: center;
+}
+
+.navbar__item {
+    height: 80px;
+}
+
+.navbar__links {
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    padding: 0 1rem;
+    height: 100%;
+    font-size: 0.8rem;
+}
+
+.navbar__btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 0rem;
+    width: 70%;
+   
+}
+
+.button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    padding: 10px 20px;
+    height: 100%;
+    width: 70%;
+    border: none;
+    outline: none;
+    border-radius: 2px;
+    background: #f7716200;
+    background-image: linear-gradient(to top, #bbff00 -15%, #1100ff 115%);
+    background-size: 100%;
+    color: #fff;
+ 
+}
+
+.button:hover {
+    background: linear-gradient(to top, #bbff00c0 0%, #1100ffa6 100%);
+    transition: all 1s ease-in;
+}
+
+.navbar__links:hover {
+    color: #49a7ff;
+    transition: all 0.2s ease-in;
+}
+
+@media screen and (max-width: 960px) {
+    .navbar__container {
+        display: flex;
+        justify-content: space-between;
+        height: 70px;
+        z-index: 1;
+        width: 100%;
+        max-width: 1300px;
+        padding: 0;
+    }
+
+    .navbar__menu {
+        display: grid;
+        grid-template-columns: auto;
+        margin: 0;
+        width: 100%;
+        position: absolute;
+        top: -1000px;
+        opacity: 0;
+        transition: all 0.5s ease;
+        height: 70vh;
+        z-index: -1;
+        background: #131313;
+    }
+
+    .navbar__menu.active {
+        background: #000000;
+        top: 100%;
+        opacity: 1;
+        transition: all 0.5s ease;
+        z-index: 99;
+        height: 70vh;
+        font-size: 1.6rem;
+    }
+
+    #navbar_logo {
+        padding-left: 25px;
+    }
+
+    .navbar__toggle .bar {
+        width: 25px;
+        height: 3px;
+        margin: 5px auto;
+        transition: all 0.3s ease-in-out;
+        background: #ffffff;
+    }
+
+    .navbar__item {
+        width: 100%;
+    }
+
+    .navbar__links {
+        text-align: center;
+        padding: 2rem;
+        width: 100%;
+        display: table;
+    }
+
+    #mobile-menu {
+        position: absolute;
+        top: 20%;
+        right: 5%;
+        transform: translate(5%, 20%);
+    }
+
+    .navbar__btn {
+        padding-bottom: 2rem;
+        width: 100%;
+    }
+
+    .button {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 50%;
+        height: 50px;
+        margin: 0;
+    }
+
+    .navbar__toggle .bar {
+        display: block;
+        cursor: pointer;
+    }
+
+    /* This is a bit of js, each nth child refers to each compnent of the element 
+        In the case it is each bar, this code allows the animation of the bar turing 
+        into a cross to occur */
+    #mobile-menu.is-active .bar:nth-child(2) {
+        opacity: 0;
+    }
+
+    #mobile-menu.is-active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(225deg);
+    }
+
+    #mobile-menu.is-active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-225deg);
+    }
+}
+
+
+/* Main sections styling starts here */
+
+.main {
+    background-color: #141414;
+}
+
+.main__container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: right;
+    justify-self: right;
+    margin: 0 auto;
+    height: 90vh;
+    background-color: #141414;
+    z-index: 1;
+    width: 100%;
+    max-width: 1300px;
+    padding: 0 50px;
+}
+
+.main__content h1 {
+    font-size: 3rem;
+    width: 200%;
+    text-align: center;
+    margin-top: 1rem;
+    background-color: #ff8177;
+    background-image: linear-gradient(to top, #eeff00 0%, #00aeff 100%);
+    background-size: 100%;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -moz-text-fill-colour: transparent;
+}
+
+
+.main__content label {
+    font-size: 1rem;
+    width: 200%;
+    text-align: center;
+    margin-top: 1rem;
+    background-color: #ff8177;
+    background-image: linear-gradient(to top, #eeff00 0%, #00aeff 100%);
+    background-size: 100%;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -moz-text-fill-colour: transparent;
+}
+
+/* Upcoming tasks table */
+    .task-list {
+        width: 200%;
+        margin: 0 auto;
+        border-collapse: collapse;
+        margin-top: 2rem;
+    }
+    .task-list th, .task-list td {
+        border: 1px solid #09ff00;
+        padding: 10px;
+        text-align: center;
+    }
+    .task-list th {
+        background-color: #000000;
+        background-color: #ff8177;
+        background-image: linear-gradient(to top, #eeff00 0%, #00aeff 100%);
+        background-size: 100%;
+        -webkit-background-clip: text;
+        -moz-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        -moz-text-fill-colour: transparent;
+    }
+    .task-list {
+        background-color: #1b1313;
+        background-color: #ff8177;
+        background-image: linear-gradient(to top, #eeff00 0%, #00aeff 100%);
+        background-size: 100%;
+        -webkit-background-clip: text;
+        -moz-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        -moz-text-fill-colour: transparent;
+    }   
+    
+    .delete_button {
+        width: 200% ;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-decoration: none;
+        padding: 10px 20px;
+        height: 7%;
+        border: none;
+        outline: none;
+        border-radius: 2px;
+        background: #f7716200;
+        background-image: linear-gradient(to top, #bbff00 -15%, #1100ff 115%);
+        background-size: 100%;
+        color: #fff;
+    }
+    
+    .delete_button:hover {
+        background: linear-gradient(to top, #bbff00c0 0%, #1100ffa6 100%);
+        transition: all 1s ease-in;
+    }
+
+    .main_table form {
+        margin-top: 2rem;
+    }
+
+    .php {
+        color: #ff0000;
+    }
+@media screen and (max-width: 750px) {
+    
+    .main__container {
+        display: grid;
+        grid-template-columns: auto;
+        align-items: center;
+        justify-content: center;
+        width: auto;
+        margin: 2 auto;
+        height: 200%;
+        
+    }
+
+    .main__content {
+        text-align: center;
+        margin-bottom: 2rem;
+        
+    }
+
+    .main__content h1 {
+        font-size: 2.5rem;
+        margin-top: 2rem; 
+        width: 100%;
+    }
+
+    .main__content h2 {
+        font-size: 1rem;
+        margin-top: 1rem;
+    }
+    
+
+    .task-list {
+        width: 100%;
+        margin: 0 auto;
+        border-collapse: collapse;
+        margin-top: 2rem;
+    }
+    .task-list th, .task-list td {
+        border: 1px solid #09ff00;
+        padding: 10px;
+        text-align: left;
+    }
+    .task-list th {
+        background-color: #f2f2f2;
+    }
+    .task-list {
+        background-color: #f9f9f9;
+    } 
+    .delete_button {
+        width: auto;
+    }
+    
+
+} 
+
+
+
