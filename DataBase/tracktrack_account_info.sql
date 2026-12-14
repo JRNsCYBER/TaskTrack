@@ -67,9 +67,7 @@ CREATE TABLE `users` (
 --
 
 INSERT INTO `users` (`id`, `username`, `pwd`, `email`, `created_at`) VALUES
-(3, 'Jerrin Edwin Jarald', '$2y$10$QFZEr7Fm5/aW9yNaiTGUxOeOJ86NodX1tq8kJO63AEqrv.9VTvnkC', 'jedwinjarald1@vlc.vic.edu.au', '2024-07-21 12:28:50'),
-(4, 'Jay Gerrick', '$2y$10$YzX7BCJgMl1m53YLZFWJv.IMXDlrVwGYadmzpeeV/EcY4.CMhB6vK', 'jay@outlook.com', '2024-07-21 12:29:34');
-
+(1, 'test1', 'test1', 'test@gmail.com', '2024-07-21 12:28:50'),
 --
 -- Indexes for dumped tables
 --
