@@ -1,0 +1,7 @@
+To Get started. 
+
+Run the WelcomePage.html in htdocs on xampp,
+
+then follow the web page instructions
+
+enjoy :) 
