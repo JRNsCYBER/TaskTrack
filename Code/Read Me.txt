@@ -1,6 +1,6 @@
 To Get started. 
 
-Run the WelcomePage.html in htdocs on xampp,
+Run the WelcomePage.html and create an account,
 
 then follow the web page instructions
 
